@@ -1,0 +1,23 @@
+{
+  "name": "mean-stack-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Spandan Patel",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mongoose": "^8.19.3"
+  },
+  "devDependencies": {},
+  "description": "Spandan's backend setup",
+  "repository": {
+    "type": "git",
+    "url": "snp85-IT340-Lab-7-repo"
+  }
+}
